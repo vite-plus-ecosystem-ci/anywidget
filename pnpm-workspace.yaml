@@ -11,9 +11,9 @@ packageExtensions:
     dependencies:
       "@babel/code-frame": ^7.0.0
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
   vitest: 5.1.2
-  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite-plus: 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
   esbuild: ^0.28.2
   typescript: ^7.0.2
   react: ^19.3.1

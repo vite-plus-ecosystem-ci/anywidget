@@ -46,3 +46,4 @@ minimumReleaseAgeExclude:
   - yuku-parser
   - "@yuku-core/*"
   - "@yuku-toolchain/*"
+  - yuku

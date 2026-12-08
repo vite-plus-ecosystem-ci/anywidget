@@ -11,9 +11,9 @@ packageExtensions:
     dependencies:
       "@babel/code-frame": ^7.0.0
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@^1.5.0
-  vitest: ^5.1.0
-  vite-plus: ^1.5.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  vitest: 5.1.2
+  vite-plus: 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
   esbuild: ^0.28.2
   typescript: ^7.0.2
   react: ^19.3.1
@@ -21,13 +21,12 @@ catalog:
   "@types/react": ^19.3.0
   "@types/react-dom": ^19.3.0
   "@types/node": ^26.6.6
+  "@vitest/browser-playwright": 5.1.2
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: "*"
-    vitest: "*"
 minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds and freshly pinned toolchain packages
   - vite-plus
@@ -47,3 +46,8 @@ minimumReleaseAgeExclude:
   - "@yuku-core/*"
   - "@yuku-toolchain/*"
   - yuku
+  - tsrs
+  - "@tsrs/*"
+overrides:
+  vite@*: "catalog:"
+  vitest@*: "catalog:"

@@ -1,34 +1,26 @@
 ---
-import {
-	buttonClass,
-	buttonSizeClass,
-	type ButtonSize,
-} from "./buttonStyles";
+import { buttonClass, buttonSizeClass, type ButtonSize } from "./buttonStyles";
 
 type Props = {
-	size?: ButtonSize;
-	initialValue?: number;
+  size?: ButtonSize;
+  initialValue?: number;
 };
 
 let { size = "xs", initialValue = 0 } = Astro.props as Props;
 ---
 
 <button
-	class:list={[
-		buttonSizeClass[size],
-		buttonClass,
-	]}
-	id="btn"
-	data-initial-value={initialValue}
->
-</button>
+  class:list={[buttonSizeClass[size], buttonClass]}
+  id="btn"
+  data-initial-value={initialValue}
+></button>
 
 <script is:inline>
-	let btn = document.querySelector("#btn");
-	let count = +btn.getAttribute("data-initial-value");
-	function setCount(value) {
-		btn.innerHTML = `count is ${value}`;
-	}
-	btn.addEventListener("click", () => setCount(++count));
-	setCount(count);
+  let btn = document.querySelector("#btn");
+  let count = +btn.getAttribute("data-initial-value");
+  function setCount(value) {
+    btn.innerHTML = `count is ${value}`;
+  }
+  btn.addEventListener("click", () => setCount(++count));
+  setCount(count);
 </script>

@@ -2,11 +2,11 @@
 import ContributorsLink from "./ContributorsLink.astro";
 
 type Props = {
-	path: string;
+  path: string;
 };
 const { path } = Astro.props as Props;
 ---
 
 <footer class="mt-auto border-t-[3px] border-[var(--theme-divider)] p-8">
-	<ContributorsLink path={path} />
+  <ContributorsLink path={path} />
 </footer>
